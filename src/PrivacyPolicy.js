@@ -11,9 +11,51 @@ const PrivacyPolicy = () => (
         <p>Hidai Bar-Mor</p>
         <p>Owner contact email: <a href="mailto:hidai25@gmail.com">hidai25@gmail.com</a></p>
         
+        <h2>Detailed information on the processing of Personal Data</h2>
+        <p>This section lists everything WristRoad collects, how, and why. It takes priority over the general text further down.</p>
+
+        <h3>In short</h3>
+        <ul>
+            <li>You don't need an account. WristRoad never asks for your name, age, email, contacts, health data or location.</li>
+            <li>There are no ads, no advertising identifiers and no tracking across other apps or websites.</li>
+            <li>Gameplay stats are optional. Nothing is sent unless you say yes, and the game plays the same if you say no.</li>
+        </ul>
+
+        <h3>Gameplay stats (optional, only with your consent)</h3>
+        <p>WristRoad for Apple Watch may ask “Share stats to improve the game?”. If you choose Share, the app sends the following over an encrypted connection:</p>
+        <ul>
+            <li>What happened in the game: that the app was opened, races started and finished, type of race, car, score, distance, time, the place you reached, whether you continued after a crash, cars unlocked, and which first-race tips you completed.</li>
+            <li>How the app performed: frames per second and graphics quality.</li>
+            <li>The Apple Watch model, the watchOS version and the app version.</li>
+            <li>A random ID made by the app on your Watch. It is not your name, your Game Center ID or an Apple identifier, and we don't try to find out who is behind it.</li>
+        </ul>
+        <p>We use this only to understand how the game is played, find problems and improve it. We don't use it for advertising, don't sell it and don't use it to build a profile of who you are. The legal basis is your consent.</p>
+
+        <h3>Who receives the stats</h3>
+        <p>The stats are received and stored for us by Mixpanel, Inc., an analytics provider, on servers in the European Union. Mixpanel handles them on our behalf and must give them the same or equal protection as described in this policy (<a href="https://mixpanel.com/legal/dpa/">data processing terms</a>, <a href="https://mixpanel.com/legal/privacy-policy/">privacy statement</a>). We share them with nobody else. As with any internet connection, the request comes from your IP address. Mixpanel doesn't store that address, and the app asks it not to look up a location from it.</p>
+
+        <h3>How long the stats are kept</h3>
+        <p>Mixpanel deletes stats automatically after two years. Stats waiting to be sent stay on your Watch until they are sent or you switch sharing off.</p>
+
+        <h3>How to say no, change your mind or have stats deleted</h3>
+        <ul>
+            <li>Switch it off at any time: open Settings in the Apple Watch app and turn off “Share anonymous stats”. Sending stops, and the app deletes the random ID and any stats still waiting on your Watch.</li>
+            <li>To have stats that were already sent deleted, email <a href="mailto:hidai25@gmail.com">hidai25@gmail.com</a> with the stats ID shown under that switch. Please copy it before switching off: without it we can't tell which stats are yours. We answer within one month, free of charge.</li>
+            <li>If a child has shared stats and you'd like them removed, a parent or guardian can do the same.</li>
+        </ul>
+
+        <h3>Game Center</h3>
+        <p>If you are signed in to Game Center, the game sends your scores to Apple's leaderboards, where other players see them with your Game Center name. The game shows you other players' names and scores the same way. Apple runs this service under its own privacy policy. We don't copy this data to our own servers or to Mixpanel.</p>
+
+        <h3>Kept only on your device</h3>
+        <p>Your progress, coins, cars, settings and reminders stay on your device and are not sent to us, except for what is listed under gameplay stats if you share them. Deleting the app deletes them.</p>
+
+        <h3>If you write to us</h3>
+        <p>If you email us, we use your address and message only to answer you.</p>
+
         <h2>Types of Data collected</h2>
-        <p>The owner does not provide a list of Personal Data types collected. Complete details on each type of Personal Data collected are provided in the dedicated sections of this privacy policy or by specific explanation texts displayed prior to the Data collection. Personal Data may be freely provided by the User, or, in case of Usage Data, collected automatically when using this Application.</p>
-        <p>Unless specified otherwise, all Data requested by this Application is mandatory and failure to provide this Data may make it impossible for this Application to provide its services. In cases where this Application specifically states that some Data is not mandatory, Users are free not to communicate this Data without consequences to the availability or the functioning of the Service. Users who are uncertain about which Personal Data is mandatory are welcome to contact the Owner. Any use of Cookies – or of other tracking tools — by this Application or by the owners of third-party services used by this Application serves the purpose of providing the Service required by the User, in addition to any other purposes described in the present document.</p>
+        <p>If you agree to share them: how the game is used, how the app performs, the device model and software version, and a random ID. They are described in full in “Detailed information on the processing of Personal Data” above.</p>
+        <p>Sharing this Data is optional. Users who don't share it can use every part of this Application. This Application doesn't use Cookies. Users with questions are welcome to contact the Owner.</p>
         <p>Users are responsible for any third-party Personal Data obtained, published or shared through this Application.</p>
 
         <h2>Mode and place of processing the Data</h2>
@@ -187,7 +229,7 @@ In the latter case, we will respond within 15 days from the time of your request
     <h4>Categories of Personal Information Collected, Used, Sold, or Shared</h4>
     <p>In this section we summarize the categories of personal information that we've collected, used, sold, or shared and the purposes thereof. You can read about these activities in detail in the section titled “Detailed information on the processing of Personal Data” within this document.</p>
     <h2>Information We Collect: The Categories of Personal Information We Collect</h2>
-    <p>We have collected the following categories of personal information about you: .</p>
+    <p>We have collected the following categories of personal information about you: internet or other electronic network activity information (how the game is used and how it performs) and an online identifier (the random ID), only from people who agreed to share them.</p>
     <p>We do not collect sensitive personal information.</p>
     <p>We will not collect additional categories of personal information without notifying you.</p>
     <h2>What Are the Purposes for Which We Use Your Personal Information?</h2>
@@ -289,10 +331,10 @@ In the latter case, we will respond within 15 days from the time of your request
 <p>This part of the document uses the term “personal data” as defined in the CPA.</p>
 
 <h2>Categories of personal data processed</h2>
-<p>In this section, we summarize the categories of personal data that we've processed and the purposes thereof. You can read about these activities in detail in the section titled “Detailed information on the processing of Persona Data” within this document.</p>
+<p>In this section, we summarize the categories of personal data that we've processed and the purposes thereof. You can read about these activities in detail in the section titled “Detailed information on the processing of Personal Data” within this document.</p>
 
 <h3>Categories of personal data we collect</h3>
-<p>We have collected the following categories of personal data:</p>
+<p>We have collected the following categories of personal data: internet or other electronic network activity information (how the game is used and how it performs) and an online identifier (the random ID), only from people who agreed to share them.</p>
 <p>We do not collect sensitive data.</p>
 <p>We will not collect additional categories of personal data without notifying you.</p>
 
@@ -302,7 +344,7 @@ In the latter case, we will respond within 15 days from the time of your request
 <p>You can freely give, deny, or withdraw such consent at any time using the contact details provided in this document.</p>
 
 <h3>How we use the data we collect: sharing of your personal data with third parties</h3>
-<p>We do not share nor disclose your personal data with third parties.</p>
+<p>We do not share nor disclose your personal data with third parties. Our analytics provider, named above, processes it on our behalf.</p>
 <p>For our purposes, the word "third party" means "a natural or legal person, public authority, agency, or body other than the consumer, controller, processor, or an affiliate of the processor or the controller" as defined by the VCDPA.</p>
 <p>For our purposes, the word "third party" means "a person, public authority, agency, or body other than a consumer, controller, processor, or affiliate of the processor or the controller." as defined by the CPA.</p>
 
@@ -346,10 +388,10 @@ In the latter case, we will respond within 15 days from the time of your request
 <p>This part of the document uses the term “personal data” as defined in the CTDPA.</p>
 
 <h3>Categories of personal data processed</h3>
-<p>In this section, we summarize the categories of personal data that we've processed and the purposes thereof. You can read about these activities in detail in the section titled “Detailed information on the processing of Persona Data” within this document.</p>
+<p>In this section, we summarize the categories of personal data that we've processed and the purposes thereof. You can read about these activities in detail in the section titled “Detailed information on the processing of Personal Data” within this document.</p>
 
 <h3>Categories of personal data we collect</h3>
-<p>We have collected the following categories of personal data:</p>
+<p>We have collected the following categories of personal data: internet or other electronic network activity information (how the game is used and how it performs) and an online identifier (the random ID), only from people who agreed to share them.</p>
 <p>We do not collect sensitive data.</p>
 <p>We will not collect additional categories of personal data without notifying you.</p>
 
@@ -360,7 +402,7 @@ In the latter case, we will respond within 15 days from the time of your request
 <p>You can freely give, deny, or withdraw such consent at any time using the contact details provided in this document.</p>
 
 <h3>How we use the data we collect: sharing of your personal data with third parties</h3>
-<p>We do not share nor disclose your personal data with third parties.</p>
+<p>We do not share nor disclose your personal data with third parties. Our analytics provider, named above, processes it on our behalf.</p>
 
 <p>For our purposes, the word "third party" means "a person, public authority, agency, or body other than a consumer, controller, processor, or affiliate of the processor or the controller." as defined by the CTDPA.</p>
 
@@ -418,10 +460,10 @@ In the latter case, we will respond within 15 days from the time of your request
 <p>This part of the document uses the term “personal data” as defined in the UCPA.</p>
 
 <h3>Categories of personal data processed</h3>
-<p>In this section, we summarize the categories of personal data that we've processed and the purposes thereof. You can read about these activities in detail in the section titled “Detailed information on the processing of Persona Data” within this document.</p>
+<p>In this section, we summarize the categories of personal data that we've processed and the purposes thereof. You can read about these activities in detail in the section titled “Detailed information on the processing of Personal Data” within this document.</p>
 
 <h3>Categories of personal data we collect</h3>
-<p>We have collected the following categories of personal data:</p>
+<p>We have collected the following categories of personal data: internet or other electronic network activity information (how the game is used and how it performs) and an online identifier (the random ID), only from people who agreed to share them.</p>
 <p>We do not collect sensitive data.</p>
 <p>We will not collect additional categories of personal data without notifying you.</p>
 
@@ -429,7 +471,7 @@ In the latter case, we will respond within 15 days from the time of your request
 <p>To find out why we process your personal data, you can read the sections titled “Detailed information on the processing of Personal Data” and “The purposes of processing” within this document.</p>
 
 <h3>How we use the data we collect: sharing of your personal data with third parties</h3>
-<p>We do not share nor disclose your personal data with third parties.</p>
+<p>We do not share nor disclose your personal data with third parties. Our analytics provider, named above, processes it on our behalf.</p>
 <p>For our purposes, the word "third party" means "a person other than: the consumer, controller, or processor; or an affiliate or contractor of the controller or the processor" as defined by the UCPA.</p>
 
 <h3>Sale of your personal data</h3>
@@ -482,7 +524,8 @@ In the latter case, we will respond within 15 days from the time of your request
 <p>The Owner reserves the right to make changes to this privacy policy at any time by notifying its Users on this page and possibly within this Application and/or - as far as technically and legally feasible - sending a notice to Users via any contact information available to the Owner. It is strongly recommended to check this page often, referring to the date of the last modification listed at the bottom.</p>
 <p>Should the changes affect processing activities performed on the basis of the User’s consent, the Owner shall collect new consent from the User, where required.</p>
 
-   
+<p>Last updated: 27 December 2026</p>
+
     </div>
 
 
