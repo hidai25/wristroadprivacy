@@ -39,8 +39,8 @@ const PrivacyPolicy = () => (
 
         <h3>How to say no, change your mind or have stats deleted</h3>
         <ul>
-            <li>Switch it off at any time: open Settings in the Apple Watch app and turn off “Share anonymous stats”. Sending stops, and the app deletes any stats still waiting on your Watch. The random ID (stats ID) then stays only on your Watch, so you can still ask us to delete what was already sent.</li>
-            <li>To have stats that were already sent deleted, email <a href="mailto:hidai25@gmail.com">hidai25@gmail.com</a> with the stats ID shown under that switch. The first 8 characters are enough. You can do this before or after switching off, but do it before you delete the app: the ID is deleted with it, and without it we can't tell which stats are yours. We answer within one month, free of charge.</li>
+            <li>Switch it off at any time: open Settings in the Apple Watch app and turn off “Share anonymous stats”. Sending stops, and the app deletes any stats still waiting on your Watch. It then sends one last message: your random ID (stats ID) with a request to delete everything stored under it. We have those stats deleted at Mixpanel, which can take a few weeks.</li>
+            <li>Questions about your stats, or a request to see or delete them? Email <a href="mailto:hidai25@gmail.com">hidai25@gmail.com</a> with the stats ID shown under that switch. The first 8 characters are enough. Switch sharing off before you delete the app: the ID is deleted with it, and without it we can't tell which stats are yours. We answer within one month, free of charge.</li>
             <li>If a child has shared stats and you'd like them removed, a parent or guardian can do the same.</li>
         </ul>
 
@@ -57,7 +57,7 @@ const PrivacyPolicy = () => (
 
         <h2>Types of Data collected</h2>
         <p>If you agree to share them: how the game is used, how the app performs, the device model and software version, and a random ID. If you join the online leaderboard: your best scores and an anonymous iCloud ID. They are described in full in “Detailed information on the processing of Personal Data” above.</p>
-        <p>Sharing this Data is optional. Users who don't share it can use every part of this Application. This Application doesn't use Cookies. Users with questions are welcome to contact the Owner.</p>
+        <p>Sharing this Data is optional. Users who don't share it can play the whole game and look at the leaderboard. Only posting scores needs the leaderboard to be on. This Application doesn't use Cookies. Users with questions are welcome to contact the Owner.</p>
         <p>Users are responsible for any third-party Personal Data obtained, published or shared through this Application.</p>
 
         <h2>Mode and place of processing the Data</h2>
