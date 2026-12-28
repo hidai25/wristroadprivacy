@@ -18,7 +18,7 @@ const PrivacyPolicy = () => (
         <ul>
             <li>You don't need an account to play. Posting scores online uses the iCloud account that is already on your Watch. WristRoad never asks for your name, age, email, contacts, health data or location.</li>
             <li>There are no ads, no advertising identifiers and no tracking across other apps or websites.</li>
-            <li>Gameplay stats and the online leaderboard are optional. Nothing is sent unless you say yes, and the game plays the same if you say no.</li>
+            <li>Gameplay stats and the online leaderboard are optional. No stats or scores are sent unless you say yes, and the game plays the same if you say no. If you are under 16, ask a parent or guardian before you say yes.</li>
         </ul>
 
         <h3>Gameplay stats (optional, only with your consent)</h3>
@@ -35,19 +35,19 @@ const PrivacyPolicy = () => (
         <p>The stats are received and stored for us by Mixpanel, Inc., an analytics provider, on servers in the European Union. Mixpanel handles them on our behalf and must give them the same or equal protection as described in this policy (<a href="https://mixpanel.com/legal/dpa/">data processing terms</a>, <a href="https://mixpanel.com/legal/privacy-policy/">privacy statement</a>). We share them with nobody else. As with any internet connection, the request comes from your IP address. Mixpanel doesn't store that address, and the app asks it not to look up a location from it.</p>
 
         <h3>How long the stats are kept</h3>
-        <p>Mixpanel deletes stats automatically after two years. Stats waiting to be sent stay on your Watch until they are sent or you switch sharing off.</p>
+        <p>Mixpanel deletes stats automatically after two years. Stats waiting to be sent stay on your Watch until they are sent, you switch sharing off, or newer ones take their place.</p>
 
         <h3>How to say no, change your mind or have stats deleted</h3>
         <ul>
-            <li>Switch it off at any time: open Settings in the Apple Watch app and turn off “Share anonymous stats”. Sending stops, and the app deletes the random ID and any stats still waiting on your Watch.</li>
-            <li>To have stats that were already sent deleted, email <a href="mailto:hidai25@gmail.com">hidai25@gmail.com</a> with the stats ID shown under that switch. Please copy it before switching off: without it we can't tell which stats are yours. We answer within one month, free of charge.</li>
+            <li>Switch it off at any time: open Settings in the Apple Watch app and turn off “Share anonymous stats”. Sending stops, and the app deletes any stats still waiting on your Watch. The random ID (stats ID) then stays only on your Watch, so you can still ask us to delete what was already sent.</li>
+            <li>To have stats that were already sent deleted, email <a href="mailto:hidai25@gmail.com">hidai25@gmail.com</a> with the stats ID shown under that switch. The first 8 characters are enough. You can do this before or after switching off, but do it before you delete the app: the ID is deleted with it, and without it we can't tell which stats are yours. We answer within one month, free of charge.</li>
             <li>If a child has shared stats and you'd like them removed, a parent or guardian can do the same.</li>
         </ul>
 
         <h3>Online leaderboard (optional, from version 1.1)</h3>
-        <p>Anyone can look at the leaderboard in the Apple Watch app. If you tap Join, the app posts your best scores for today, this week and all time. Other players see each score with a name the game makes up, such as “Rapid Robot 57”.</p>
+        <p>Anyone can look at the leaderboard in the Apple Watch app. Opening it gets the list of scores from Apple's iCloud. If you tap Join, the app posts your best scores for today, this week and all time. Other players see each score with a name the game makes up, such as “Rapid Robot 57”.</p>
         <p>The scores are stored in this app's database in Apple's iCloud, under an anonymous ID that iCloud makes for this app only. The made-up name comes from that ID. We don't get your name, email or Apple Account. We use the scores only to show the leaderboard, and don't share them with Mixpanel or anyone else. The legal basis is your consent. Apple runs iCloud under its own privacy policy.</p>
-        <p>Scores stay until a better one replaces them or you remove them. To remove them, open Settings in the Apple Watch app and turn off “Online leaderboard”. If you no longer have the app, email <a href="mailto:hidai25@gmail.com">hidai25@gmail.com</a> with your made-up name. Deleting the app doesn't remove posted scores by itself.</p>
+        <p>Each board keeps one score per player. It stays until you remove it or a new one takes its place: a better one, or your first one in a new day or week. To remove your scores, open Settings in the Apple Watch app and turn off “Online leaderboard”. If you no longer have the app, or your Watch now uses another iCloud account, email <a href="mailto:hidai25@gmail.com">hidai25@gmail.com</a> with your made-up name and your score, because two players can get the same name. Deleting the app doesn't remove posted scores by itself.</p>
 
         <h3>Kept only on your device</h3>
         <p>Your progress, coins, cars, settings and reminders stay on your device and are not sent to us, except for your scores if you join the online leaderboard, and what is listed under gameplay stats if you share them. Deleting the app deletes them.</p>
@@ -526,7 +526,7 @@ In the latter case, we will respond within 15 days from the time of your request
 <p>The Owner reserves the right to make changes to this privacy policy at any time by notifying its Users on this page and possibly within this Application and/or - as far as technically and legally feasible - sending a notice to Users via any contact information available to the Owner. It is strongly recommended to check this page often, referring to the date of the last modification listed at the bottom.</p>
 <p>Should the changes affect processing activities performed on the basis of the User’s consent, the Owner shall collect new consent from the User, where required.</p>
 
-<p>Last updated: 27 December 2026</p>
+<p>Last updated: 28 December 2026</p>
 
     </div>
 
