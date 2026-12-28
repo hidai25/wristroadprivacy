@@ -16,9 +16,9 @@ const PrivacyPolicy = () => (
 
         <h3>In short</h3>
         <ul>
-            <li>You don't need an account. WristRoad never asks for your name, age, email, contacts, health data or location.</li>
+            <li>You don't need an account to play. Posting scores online uses the iCloud account that is already on your Watch. WristRoad never asks for your name, age, email, contacts, health data or location.</li>
             <li>There are no ads, no advertising identifiers and no tracking across other apps or websites.</li>
-            <li>Gameplay stats are optional. Nothing is sent unless you say yes, and the game plays the same if you say no.</li>
+            <li>Gameplay stats and the online leaderboard are optional. Nothing is sent unless you say yes, and the game plays the same if you say no.</li>
         </ul>
 
         <h3>Gameplay stats (optional, only with your consent)</h3>
@@ -44,17 +44,19 @@ const PrivacyPolicy = () => (
             <li>If a child has shared stats and you'd like them removed, a parent or guardian can do the same.</li>
         </ul>
 
-        <h3>Game Center</h3>
-        <p>If you are signed in to Game Center, the game sends your scores to Apple's leaderboards, where other players see them with your Game Center name. The game shows you other players' names and scores the same way. Apple runs this service under its own privacy policy. We don't copy this data to our own servers or to Mixpanel.</p>
+        <h3>Online leaderboard (optional, from version 1.1)</h3>
+        <p>Anyone can look at the leaderboard in the Apple Watch app. If you tap Join, the app posts your best scores for today, this week and all time. Other players see each score with a name the game makes up, such as “Rapid Robot 57”.</p>
+        <p>The scores are stored in this app's database in Apple's iCloud, under an anonymous ID that iCloud makes for this app only. The made-up name comes from that ID. We don't get your name, email or Apple Account. We use the scores only to show the leaderboard, and don't share them with Mixpanel or anyone else. The legal basis is your consent. Apple runs iCloud under its own privacy policy.</p>
+        <p>Scores stay until a better one replaces them or you remove them. To remove them, open Settings in the Apple Watch app and turn off “Online leaderboard”. If you no longer have the app, email <a href="mailto:hidai25@gmail.com">hidai25@gmail.com</a> with your made-up name. Deleting the app doesn't remove posted scores by itself.</p>
 
         <h3>Kept only on your device</h3>
-        <p>Your progress, coins, cars, settings and reminders stay on your device and are not sent to us, except for what is listed under gameplay stats if you share them. Deleting the app deletes them.</p>
+        <p>Your progress, coins, cars, settings and reminders stay on your device and are not sent to us, except for your scores if you join the online leaderboard, and what is listed under gameplay stats if you share them. Deleting the app deletes them.</p>
 
         <h3>If you write to us</h3>
         <p>If you email us, we use your address and message only to answer you.</p>
 
         <h2>Types of Data collected</h2>
-        <p>If you agree to share them: how the game is used, how the app performs, the device model and software version, and a random ID. They are described in full in “Detailed information on the processing of Personal Data” above.</p>
+        <p>If you agree to share them: how the game is used, how the app performs, the device model and software version, and a random ID. If you join the online leaderboard: your best scores and an anonymous iCloud ID. They are described in full in “Detailed information on the processing of Personal Data” above.</p>
         <p>Sharing this Data is optional. Users who don't share it can use every part of this Application. This Application doesn't use Cookies. Users with questions are welcome to contact the Owner.</p>
         <p>Users are responsible for any third-party Personal Data obtained, published or shared through this Application.</p>
 
